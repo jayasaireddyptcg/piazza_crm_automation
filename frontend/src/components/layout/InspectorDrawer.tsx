@@ -51,20 +51,20 @@ export const InspectorDrawer: React.FC<InspectorDrawerProps> = ({
         {node.data.nodeType === 'trigger' && (
           <TriggerInspector
             subType={node.data.subType as any}
-            config={node.data.config}
+            config={node.data.config as any}
             onUpdate={handleUpdate}
           />
         )}
         {node.data.nodeType === 'condition' && (
           <ConditionInspector
-            config={node.data.config}
+            config={node.data.config as any}
             onUpdate={handleUpdate}
           />
         )}
         {node.data.nodeType === 'action' && (
           <ActionInspector
             subType={node.data.subType as any}
-            config={node.data.config}
+            config={node.data.config as any}
             onUpdate={handleUpdate}
           />
         )}
