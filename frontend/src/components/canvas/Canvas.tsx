@@ -103,7 +103,7 @@ export const Canvas: React.FC<CanvasProps> = ({
           onNodesChange={onNodesChange}
           onEdgesChange={onEdgesChange}
           onConnect={onConnect}
-          onNodeClick={onNodeClick}
+          onNodeClick={(event, node) => onNodeClick(event, node as AutomationNode)}
           onInit={setReactFlowInstance}
           nodeTypes={nodeTypes}
           fitView
